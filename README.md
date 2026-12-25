@@ -15,8 +15,6 @@ Cybersecurity graduate focused on offensive security.<br>
 
 <h2>🗂 Case files</h2>
 
-<img src="./radar.svg" width="100%" alt="Radar: NexaPay, RedRecon, OSINT report, phishing simulation"/>
-
 <details>
 <summary><b>🌐 NexaPay: web application pentest (8 vulnerabilities)</b></summary>
 <br>
@@ -87,12 +85,6 @@ Client-side attack scenario against a game producer during pre-launch.
 <img src="./map.svg" width="100%" alt="Web &amp; API: OWASP Top 10, IDOR / BOLA, JWT, Business Logic; AD &amp; Network: Nmap, BloodHound, Kerberoasting, Pivoting; OSINT: Geolocation, Reverse Image, Video Check, AI Detection; Tooling: Python, Bash, Scapy, C++"/>
 
 <img src="./divider.svg" width="100%" alt=""/>
-
-<img src="./network.svg" width="100%" alt="Lab attack path"/>
-
-<img src="./osint.svg" width="100%" alt="OSINT skills"/>
-
-<img src="./modules.svg" width="100%" alt="RedRecon modules"/>
 
 <h2>🚩 Mini challenge</h2>
 
