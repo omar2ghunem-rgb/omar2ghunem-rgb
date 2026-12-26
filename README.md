@@ -75,7 +75,21 @@ Client-side attack scenario against a game producer during pre-launch.
 [📄 Read the full report](https://github.com/omar2ghunem-rgb/red-team-portfolio/blob/main/02-red-team-simulation/nexavolt-client-side-attack-report)
 
 </details>
+<details>
+<summary><b>🖧 Network penetration test: Metasploitable 2 & Windows 10</b></summary>
+<br>
 
+End-to-end internal pentest across Linux and Windows targets, PTES-aligned (recon → scanning → enumeration → exploitation → post-exploitation).
+
+- Critical RCE vectors on Metasploitable 2 (vsFTPd backdoor, distccd)
+- Windows 10 compromised via unpatched MS17-010 (EternalBlue), SMB signing disabled
+- NTLMv2 hash capture via LLMNR/NBT-NS poisoning (Responder) + offline cracking (John the Ripper)
+- Post-exploitation via Evil-WinRM; privilege-escalation path identified (SeImpersonatePrivilege)
+- Nmap firewall/IDS evasion: fragmentation, decoys, spoofed source port, timing control
+
+[📄 Read the full report](https://github.com/omar2ghunem-rgb/red-team-portfolio/blob/main/07-network-pentest/NetPentest-Omar-Ghunem.md)
+
+</details>
 <img src="./divider.svg" width="100%" alt=""/>
 
 <img src="./chain.svg" width="100%" alt="Recon, exploit, pivot, report"/>
