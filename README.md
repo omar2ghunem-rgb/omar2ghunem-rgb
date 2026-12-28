@@ -87,7 +87,7 @@ End-to-end internal pentest across Linux and Windows targets, PTES-aligned (reco
 - Post-exploitation via Evil-WinRM; privilege-escalation path identified (SeImpersonatePrivilege)
 - Nmap firewall/IDS evasion: fragmentation, decoys, spoofed source port, timing control
 
-[📄 Read the full report](https://github.com/omar2ghunem-rgb/red-team-portfolio/blob/main/07-network-pentest/NetPentest-Omar-Ghunem.md)
+[📄 Read the full report](https://github.com/omar2ghunem-rgb/red-team-portfolio/blob/main/07-network-pentest/NetPentest-Omar-Ghunem-md/NetPentest-Omar-Ghunem.md)
 
 </details>
 <img src="./divider.svg" width="100%" alt=""/>
